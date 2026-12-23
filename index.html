@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{if(localStorage.getItem('framo-lang')==='en')location.replace('en/'+location.hash)}catch(e){}</script>
 <title>FRAMO 프레이모 | AI 인스타그램 운영 대행</title>
 <meta name="description" content="카드뉴스·릴스 기획부터 제작, 예약 업로드, 월간 리포트까지. FRAMO가 여러 AI 플랫폼을 하나의 시스템으로 묶어 인스타그램 계정을 운영합니다. 피트니스 · 외식 · 패션 · 라이프스타일.">
 <link rel="canonical" href="https://framo.kr/">
+<link rel="alternate" hreflang="ko" href="https://framo.kr/">
+<link rel="alternate" hreflang="en" href="https://framo.kr/en/">
+<link rel="alternate" hreflang="x-default" href="https://framo.kr/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://framo.kr/">
 <meta property="og:site_name" content="FRAMO">
+<meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="FRAMO 프레이모 | AI 인스타그램 운영 대행">
 <meta property="og:description" content="카드뉴스·릴스 기획 → 제작 → 업로드 → 리포트. 첫 샘플 1세트 무료.">
 <meta property="og:image" content="https://framo.kr/og.png">
@@ -16,181 +21,78 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#111111">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#F4F2EC,#111111);--ink:light-dark(#111111,#F4F2EC);--sub:light-dark(#4a4a46,#b9b7b0);--card:light-dark(#ffffff,#1b1b1b);--line:light-dark(#dddad1,#2a2a2a);--volt:#E6FF3D;--hi:light-dark(#111111,#E6FF3D)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Inter",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
-h1,h2,h3{font-family:"Inter","Noto Sans KR",sans-serif;line-height:1.12;margin:0}
-a{color:inherit}
-.w{max-width:1180px;margin:0 auto;padding:0 20px}
-section{padding:72px 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(28px,4vw,40px);font-weight:900;margin-bottom:14px}
-.lead{color:var(--sub);max-width:62ch;margin:0 0 32px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<meta name="theme-color" content="#0d0d0d">
+<link rel="preload" as="font" type="font/woff2" href="assets/wanted-sans.woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<a class="skip" href="#service">본문으로 건너뛰기</a>
+<header class="top"><a class="home" href="#top" aria-label="FRAMO 처음으로"><svg class="logo" viewBox="195 118 1210 265" aria-hidden="true"><path d="M215.0056271101663 366.4499187195198H271.27672877328996V277.1976991371764H376.1598099287233V230.93034888083028H271.27672877328996V181.38051769413528H383.19369763661376V133.55008128048016H215.0056271101663Z M401.563086157309 366.4499187195198H457.8341878204327V289.07715393272474H494.09778667000126L532.0807802926097 366.4499187195198H591.4780542703514L546.7737901713142 277.66662498436915C571.1579342253345 265.0056271101663 585.3820182568463 242.18456921345503 585.3820182568463 212.3296236088533C585.3820182568463 164.03026134800547 551.4630486432412 133.55008128048016 497.536576216081 133.55008128048016H401.563086157309ZM457.8341878204327 244.8418156808803V179.6611229210954H493.6288608228086C516.293610103789 179.6611229210954 530.3613855195699 192.4784294110291 530.3613855195699 212.3296236088533C530.3613855195699 232.0245091909466 516.293610103789 244.8418156808803 493.78516943853947 244.8418156808803Z M594.6855070651495 366.4499187195198H655.802175815931L670.0262598474428 321.58934600475175H752.7135175690885L766.4686757534076 366.4499187195198H829.304739277229L748.805802175816 133.55008128048016H674.7155183193698ZM684.0940352632238 277.66662498436915 688.314367887958 264.0677754157809C696.4424159059648 238.12054520445164 703.945229461048 212.6422408403151 711.9169688633239 184.03776416156057C719.7323996498687 212.6422408403151 727.235213204952 238.12054520445164 734.894335375766 264.0677754157809L739.1146680005003 277.66662498436915Z M841.890709015881 366.4499187195198H897.0676503688884V265.6308615730899C897.0676503688884 250.3126172314618 895.9734900587721 222.33337501563085 895.3482555958485 195.6046017256471C903.0073777666626 222.80230086282353 910.8228085532076 250.62523446292357 915.6683756408654 265.6308615730899L949.7436538702015 366.4499187195198H995.2294610478931L1028.6795048143056 265.6308615730899C1033.6813805176944 250.0 1041.65311991997 220.77028885832186 1049.468550706515 192.4784294110291C1048.8433162435915 220.14505439539826 1047.5928473177444 249.68738276853819 1047.5928473177444 265.6308615730899V366.4499187195198H1102.7697886707517V133.55008128048016H1019.4572964861825L989.7586594973116 224.99062148305612C985.3820182568464 239.83993997749155 978.348130548956 265.474552957359 972.5647117669128 287.51406777541575C966.7812929848694 265.474552957359 959.5910966612481 239.83993997749155 955.058146805052 224.99062148305612L925.0468925847193 133.55008128048016H841.890709015881Z" fill="currentColor"/><rect class="box" x="1151.06" y="159.43" width="223.05" height="181.13" rx="39.33" fill="none" stroke="currentColor" stroke-width="51.77"/><path d="M1230.90,208.08 L1306.36,250.00 L1230.90,291.92 Z" fill="#E6FF3D" stroke="#E6FF3D" stroke-width="13.42" stroke-linejoin="round"/></svg></a>
+<nav aria-label="주요 메뉴"><a href="#service">서비스</a><a href="#how">제작 방식</a><a href="#plans">요금</a><a href="#work">작업 사례</a></nav>
+<a class="go" href="#contact">문의하기</a><a class="lang" href="en/" hreflang="en" lang="en">English</a></header>
 
-<style>
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-header .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
-.logo{height:28px;width:auto;color:var(--ink);display:block}
-@media (prefers-color-scheme:light){:root:not([data-theme=dark]) header .logo rect{fill:currentColor}}:root[data-theme=light] header .logo rect{fill:currentColor}
-nav{display:flex;gap:18px;font-size:15px}
-nav a{text-decoration:none;color:var(--sub)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:12px;background:var(--volt);color:#111;font-weight:700;text-decoration:none;border:0;font-size:15px;cursor:pointer}
-.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
-@media(max-width:720px){nav{display:none}}
-</style>
-<header><div class="w"><svg class="logo" viewBox="195 118 1210 265" role="img" aria-label="FRAMO"><path d="M215.0056271101663 366.4499187195198H271.27672877328996V277.1976991371764H376.1598099287233V230.93034888083028H271.27672877328996V181.38051769413528H383.19369763661376V133.55008128048016H215.0056271101663Z M401.563086157309 366.4499187195198H457.8341878204327V289.07715393272474H494.09778667000126L532.0807802926097 366.4499187195198H591.4780542703514L546.7737901713142 277.66662498436915C571.1579342253345 265.0056271101663 585.3820182568463 242.18456921345503 585.3820182568463 212.3296236088533C585.3820182568463 164.03026134800547 551.4630486432412 133.55008128048016 497.536576216081 133.55008128048016H401.563086157309ZM457.8341878204327 244.8418156808803V179.6611229210954H493.6288608228086C516.293610103789 179.6611229210954 530.3613855195699 192.4784294110291 530.3613855195699 212.3296236088533C530.3613855195699 232.0245091909466 516.293610103789 244.8418156808803 493.78516943853947 244.8418156808803Z M594.6855070651495 366.4499187195198H655.802175815931L670.0262598474428 321.58934600475175H752.7135175690885L766.4686757534076 366.4499187195198H829.304739277229L748.805802175816 133.55008128048016H674.7155183193698ZM684.0940352632238 277.66662498436915 688.314367887958 264.0677754157809C696.4424159059648 238.12054520445164 703.945229461048 212.6422408403151 711.9169688633239 184.03776416156057C719.7323996498687 212.6422408403151 727.235213204952 238.12054520445164 734.894335375766 264.0677754157809L739.1146680005003 277.66662498436915Z M841.890709015881 366.4499187195198H897.0676503688884V265.6308615730899C897.0676503688884 250.3126172314618 895.9734900587721 222.33337501563085 895.3482555958485 195.6046017256471C903.0073777666626 222.80230086282353 910.8228085532076 250.62523446292357 915.6683756408654 265.6308615730899L949.7436538702015 366.4499187195198H995.2294610478931L1028.6795048143056 265.6308615730899C1033.6813805176944 250.0 1041.65311991997 220.77028885832186 1049.468550706515 192.4784294110291C1048.8433162435915 220.14505439539826 1047.5928473177444 249.68738276853819 1047.5928473177444 265.6308615730899V366.4499187195198H1102.7697886707517V133.55008128048016H1019.4572964861825L989.7586594973116 224.99062148305612C985.3820182568464 239.83993997749155 978.348130548956 265.474552957359 972.5647117669128 287.51406777541575C966.7812929848694 265.474552957359 959.5910966612481 239.83993997749155 955.058146805052 224.99062148305612L925.0468925847193 133.55008128048016H841.890709015881Z" fill="currentColor"/><rect x="1151.06" y="159.43" width="223.05" height="181.13" rx="39.33" fill="none" stroke="currentColor" stroke-width="51.77"/><path d="M1230.90,208.08 L1306.36,250.00 L1230.90,291.92 Z" fill="#E6FF3D" stroke="#E6FF3D" stroke-width="13.42" stroke-linejoin="round"/></svg><nav><a href="#service">서비스</a><a href="#how">제작 방식</a><a href="#plans">요금</a><a href="#work">작업 사례</a></nav><a class="btn" href="#contact">문의하기</a></div></header>
+<main id="top">
+<section class="hero">
+<div class="asm" role="img" aria-label="여러 AI가 만든 이미지, 영상, 카피, 내레이션이 FRAMO 프레임 안에서 게시물 하나로 완성되고, 한 달 달력에 게시 시간과 함께 놓이는 그림" data-a="assets/" data-p='[["latte", "c8", "이번 주<br>신메뉴", "신메뉴 출시 안내", "딸기 라테, 이번 주부터 나옵니다."], ["kettlebell", "c1", "손이 찢어지는<br>3가지 이유", "손 관리 방법", "굳은살, 그냥 두면 찢어집니다."], ["coat", "c6", "가을<br>출근룩 5", "가을 코디 추천", "코트 한 벌로 닷새를 입어 봤습니다."], ["flowers", "c5", "첫 방문<br>고객 혜택", "할인 이벤트 안내", "처음 오신 분께 한 송이 더 드립니다."]]'><div class="in" aria-hidden="true">
+<div class="pc im"><em>이미지 AI</em><div class="ly"><img src="assets/latte-raw.webp" width="552" height="690" alt=""></div></div>
+<div class="pc cp"><em>카피 AI</em><s>신메뉴 출시 안내</s><div class="ly cv c8"><p>이번 주<br>신메뉴</p></div></div>
+<div class="pc fl"><em>영상 AI</em><div class="ly"><img src="assets/latte-reel.webp" width="1000" height="250" alt=""></div></div>
+<div class="pc vo"><em>보이스 AI</em><div class="ly"><span class="wv"><i style="height:3%"></i><i style="height:5%"></i><i style="height:9%"></i><i style="height:14%"></i><i style="height:22%"></i><i style="height:34%"></i><i style="height:48%"></i><i style="height:62%"></i><i style="height:40%"></i><i style="height:26%"></i><i style="height:58%"></i><i style="height:82%"></i><i style="height:96%"></i><i style="height:70%"></i><i style="height:44%"></i><i style="height:30%"></i><i style="height:52%"></i><i style="height:76%"></i><i style="height:60%"></i><i style="height:34%"></i><i style="height:20%"></i><i style="height:12%"></i><i style="height:8%"></i><i style="height:16%"></i><i style="height:36%"></i><i style="height:64%"></i><i style="height:88%"></i><i style="height:72%"></i><i style="height:50%"></i><i style="height:78%"></i><i style="height:100%"></i><i style="height:84%"></i><i style="height:56%"></i><i style="height:38%"></i><i style="height:24%"></i><i style="height:42%"></i><i style="height:66%"></i><i style="height:54%"></i><i style="height:30%"></i><i style="height:18%"></i><i style="height:10%"></i><i style="height:6%"></i><i style="height:14%"></i><i style="height:28%"></i><i style="height:46%"></i><i style="height:70%"></i><i style="height:58%"></i><i style="height:36%"></i><i style="height:22%"></i><i style="height:40%"></i><i style="height:62%"></i><i style="height:80%"></i><i style="height:68%"></i><i style="height:46%"></i><i style="height:28%"></i><i style="height:16%"></i><i style="height:9%"></i><i style="height:5%"></i></span></div></div>
+<div class="fm"><div class="post cv c8"><img src="assets/latte-900.webp" width="900" height="1125" alt="" fetchpriority="high"><p>이번 주<br>신메뉴</p><span class="say"><span class="wv"><i style="height:3%"></i><i style="height:5%"></i><i style="height:9%"></i><i style="height:14%"></i><i style="height:22%"></i><i style="height:34%"></i><i style="height:48%"></i><i style="height:62%"></i><i style="height:40%"></i><i style="height:26%"></i><i style="height:58%"></i><i style="height:82%"></i><i style="height:96%"></i><i style="height:70%"></i><i style="height:44%"></i><i style="height:30%"></i><i style="height:52%"></i><i style="height:76%"></i><i style="height:60%"></i><i style="height:34%"></i><i style="height:20%"></i><i style="height:12%"></i></span><q>딸기 라테, 이번 주부터 나옵니다.</q></span></div></div><div class="bd"><svg viewBox="1125 133 275 233" aria-hidden="true"><rect x="1151.06" y="159.43" width="223.05" height="181.13" rx="39.33" fill="#0d0d0d" stroke="#0d0d0d" stroke-width="51.77"/><path d="M1230.90,208.08 L1306.36,250.00 L1230.90,291.92 Z" fill="#E6FF3D" stroke="#E6FF3D" stroke-width="13.42" stroke-linejoin="round"/></svg></div>
+<ul class="cal"><li class="hd">월</li><li class="hd">화</li><li class="hd">수</li><li class="hd">목</li><li class="hd">금</li><li class="hd">토</li><li class="hd">일</li><li class="off"></li><li class="d" data-k="1"><i style="background-image:url(assets/coat-t.webp)"></i><time>12:00</time></li><li class="d" data-k="2"><i style="background-image:url(assets/brunch-t.webp)"></i><time>11:00</time></li><li class="d" data-k="3">3</li><li class="d" data-k="4"><i style="background-image:url(assets/knit-t.webp)"></i><time>19:00</time></li><li class="d" data-k="5"><i style="background-image:url(assets/stretch-t.webp)"></i><time>08:30</time></li><li class="d" data-k="6">6</li><li class="d" data-k="7"><i style="background-image:url(assets/ceramics-t.webp)"></i><time>20:00</time></li><li class="d" data-k="8"><i style="background-image:url(assets/flowers-t.webp)"></i><time>17:00</time></li><li class="d" data-k="9">9</li><li class="d" data-k="10"><i style="background-image:url(assets/latte-t.webp)"></i><time>18:30</time></li><li class="d" data-k="11"><i style="background-image:url(assets/kettlebell-t.webp)"></i><time>07:30</time></li><li class="d" data-k="12">12</li><li class="d" data-k="13"><i style="background-image:url(assets/knit-t.webp)"></i><time>12:00</time></li><li class="d" data-k="14">14</li><li class="d" data-k="15">15</li><li class="d" data-k="16">16</li><li class="d" data-k="17">17</li><li class="d" data-k="18">18</li><li class="d" data-k="19">19</li><li class="d" data-k="20">20</li><li class="d" data-k="21">21</li><li class="d" data-k="22">22</li><li class="d" data-k="23">23</li><li class="d" data-k="24">24</li><li class="d" data-k="25">25</li><li class="d" data-k="26">26</li><li class="d" data-k="27">27</li><li class="d" data-k="28">28</li><li class="d" data-k="29">29</li><li class="d" data-k="30">30</li><li class="d" data-k="31">31</li></ul>
+<p class="z z1"><b>기획하고 만들고</b><span>마케팅 AI 에이전트</span></p><p class="z z2"><b>검수하고 승인하고</b><span>사람과 사장님</span></p><p class="z z3"><b>예약하고 리포트까지</b><span>마케팅 AI 에이전트</span></p><small class="eg">예시 화면</small>
+</div></div>
+<div class="txt"><h1><span>SNS 운영,</span> <br class="m"><span>AI 제작팀에게</span> <br><span>통째로 맡기세요</span></h1>
+<div><p>이미지, 영상, 카피, 내레이션을 각각 다른 AI가 만들어 인스타그램 게시물 하나로 완성합니다. 사람이 검수하고 사장님이 승인한 게시물만, 예약한 시간에 자동으로 올라갑니다.</p><div class="cta"><a class="btn" href="#contact">무료 샘플 받아보기</a><a class="link" href="#plans">요금 보기</a></div></div></div>
+</section>
 
-<style>
-.hero{border:0;padding:56px 0 72px}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
-.hero h1{font-size:clamp(34px,5.2vw,52px);font-weight:900;letter-spacing:-.02em}
-.hero h1 b{color:var(--hi)}
-.hero p{font-size:18px;color:var(--sub);margin:20px 0 28px;max-width:52ch}
-.cta{display:flex;gap:10px;flex-wrap:wrap}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;font-size:14px;color:var(--sub)}
-.chips span{border:1px solid var(--line);border-radius:999px;padding:5px 12px}
-.phone{justify-self:center;width:min(340px,100%);aspect-ratio:9/18.5;border-radius:42px;background:#0b0b0b;border:10px solid #262626;padding:14px 10px;box-shadow:0 30px 80px rgba(0,0,0,.35);display:flex;flex-direction:column;gap:10px;color:#F4F2EC}
-.ph-top{display:flex;align-items:center;gap:10px;padding:4px 4px 0}
-.ph-av{width:44px;height:44px;border-radius:50%;background:#111;border:2px solid #E6FF3D;display:grid;place-items:center}
-.ph-av i{width:22px;height:18px;border:3px solid #F4F2EC;border-radius:6px;position:relative}
-.ph-av i::after{content:"";position:absolute;left:5px;top:2.5px;border-left:7px solid #E6FF3D;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
-.ph-top b{font:700 14px Inter,sans-serif}.ph-top small{display:block;font-size:11px;color:#9a988f}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;flex:1;align-content:start}
-.t{aspect-ratio:4/5;padding:7px;font-size:10.5px;line-height:1.25;font-weight:700;display:flex;align-items:flex-end;overflow:hidden}
-.t.a{background:#E6FF3D;color:#111}.t.b{background:#262626}.t.c{background:#F4F2EC;color:#111}.t.d{background:#3a3a3a}
-.ph-note{font-size:11px;color:#8f8d86;text-align:center}
-@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}.phone{width:min(300px,100%)}}
-</style>
-<section class="hero"><div class="w">
-<div>
-<h1>인스타그램 운영,<br><b>AI 제작팀</b>에게<br>통째로 맡기세요</h1>
-<p>FRAMO는 기획부터 카드뉴스·숏폼 영상 제작, 업로드, 월간 리포트까지 한 번에 처리하는 SNS 운영 대행 서비스입니다. 여러 AI 도구를 하나의 제작 흐름으로 묶어, 1인 매장과 브랜드도 꾸준히 올릴 수 있게 만듭니다.</p>
-<div class="cta"><a class="btn" href="#contact">무료 샘플 받아보기</a><a class="btn ghost" href="#plans">요금 보기</a></div>
-<div class="chips"><span>피트니스·스포츠</span><span>외식·카페</span><span>패션</span><span>라이프스타일</span></div>
-</div>
-<div class="phone" aria-label="FRAMO가 운영하는 피드 예시">
-<div class="ph-top"><div class="ph-av"><i></i></div><div><b>your.brand</b><small>운영 대행: FRAMO</small></div></div>
-<div class="grid" id="feed"></div>
-<div class="ph-note">예시 화면입니다</div>
-</div>
-</div></section>
+<section class="svc" id="service">
+<figure><picture><source media="(max-width:860px)" srcset="assets/owner-900.webp"><img src="assets/owner-2000.webp" width="2000" height="1333" alt="카페 카운터에 기대 휴대폰을 보며 미소 짓는 사장님" loading="lazy" decoding="async"></picture>
+<figcaption><h2>사장님은<br>승인만 하세요</h2><p class="lead">촬영 팀도, 디자이너도, 매일 올릴 시간도 없어도 됩니다. 계정에 필요한 콘텐츠를 FRAMO가 매달 만들어 올립니다.</p></figcaption></figure>
+<ul class="rows"><li><b>월 8~25건</b><h3>카드뉴스</h3><p>업종에 맞는 꿀팁, 신메뉴, 신상, 이벤트를 저장·공유되는 캐러셀로 만듭니다.</p></li><li><b>월 4~25건</b><h3>숏폼 영상</h3><p>AI 영상과 내레이션으로 릴스를 만들고, 보유 영상이 있으면 편집해 씁니다.</p></li><li><b>매월</b><h3>기획과 캘린더</h3><p>주간 테마와 30일 캘린더를 먼저 보여드리고 승인받습니다.</p></li><li><b>매월</b><h3>업로드와 리포트</h3><p>최적 시간에 예약 업로드하고, 반응 좋은 콘텐츠와 다음 달 계획을 정리해 드립니다.</p></li></ul>
+</section>
 
-<style>
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.svc div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
-.svc h3{font-size:19px;font-weight:800;margin-bottom:8px}
-.svc p{margin:0;color:var(--sub);font-size:15px}
-.svc em{font-style:normal;display:inline-block;font:800 13px Inter,sans-serif;background:var(--volt);color:#111;border-radius:6px;padding:2px 8px;margin-bottom:14px}
-</style>
-<section id="service"><div class="w">
-<h2>사장님은 승인만 하세요</h2>
-<p class="lead">촬영 팀도, 디자이너도, 매일 올릴 시간도 없어도 됩니다. 계정에 필요한 콘텐츠를 FRAMO가 매달 만들어 올립니다.</p>
-<div class="svc" id="svc"></div>
-</div></section>
+<section class="biz" id="business">
+<div class="stage"><img class="bw" src="assets/street-1600.webp" srcset="assets/street-1600.webp 1600w, assets/street-2400.webp 2400w" sizes="(max-width:860px) 103svh, 100vw" width="2400" height="1350" alt="나란히 붙은 네 가게가 있는 비 온 뒤의 골목: 체육관, 카페, 옷 가게, 꽃과 소품 가게" loading="lazy" decoding="async"><img class="col" src="assets/street-1600.webp" srcset="assets/street-1600.webp 1600w, assets/street-2400.webp 2400w" sizes="(max-width:860px) 103svh, 100vw" width="2400" height="1350" alt="" loading="lazy" decoding="async">
+<div class="fr"><svg viewBox="1125 133 275 233" aria-hidden="true"><rect x="1151.06" y="159.43" width="223.05" height="181.13" rx="39.33" fill="#0d0d0d" stroke="#0d0d0d" stroke-width="51.77"/><path d="M1230.90,208.08 L1306.36,250.00 L1230.90,291.92 Z" fill="#E6FF3D" stroke="#E6FF3D" stroke-width="13.42" stroke-linejoin="round"/></svg></div>
+<div class="signs" role="group" aria-label="업종 보기"><button type="button" aria-pressed="false">피트니스·스포츠</button><button type="button" aria-pressed="true">외식·카페</button><button type="button" aria-pressed="false">패션</button><button type="button" aria-pressed="false">라이프스타일</button></div></div>
+<div class="txt"><h2>이런 업종을<br>맡을 수 있습니다</h2><p class="lead">피트니스·스포츠부터 시작했고, 외식·카페, 패션, 라이프스타일 브랜드도 맡을 수 있습니다.</p></div>
+</section>
 
-<style>
-.steps{display:grid;gap:12px;counter-reset:s}
-.st{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
-.st::before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:12px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:800 18px Inter,sans-serif}
-.st h3{font-size:18px;font-weight:800;margin:2px 0 4px}.st p{margin:0;color:var(--sub);font-size:15px}
-.stack-line{margin-top:22px;font-size:15px;color:var(--sub)}
-.stack-line b{color:var(--ink)}
-</style>
-<section id="how"><div class="w">
-<h2>여러 AI를 하나의 제작 라인으로</h2>
-<p class="lead">이미지, 영상, 내레이션, 카피를 각각 다른 AI 도구로 만들고, 사람이 기획과 검수를 맡습니다. 그래서 적은 비용으로 꾸준히 올릴 수 있습니다.</p>
-<div class="steps" id="steps"></div>
-<p class="stack-line"><b>Claude · Higgsfield · ElevenLabs</b>를 비롯한 여러 AI 플랫폼을 하나의 시스템으로 묶었습니다. 작업마다 가장 강한 AI를 골라 연결하기 때문에, 따로따로 맡기던 기획·디자인·영상 편집·내레이션이 하나의 흐름 안에서 빠르고 일관되게 끝납니다.</p>
-</div></section>
+<section class="wall" id="samples">
+<header><h2>이런 게시물을 만듭니다</h2><p class="lead">FRAMO가 AI로 만든 예시입니다. 고객사 작업이 아닙니다.</p></header>
+<div class="grid"><div class="cv c1" role="img" aria-label="흰 가루 묻은 두 손이 빨간 케틀벨을 쥔 게시물 예시"><img src="assets/kettlebell-500.webp" srcset="assets/kettlebell-500.webp 500w, assets/kettlebell-900.webp 900w" sizes="(max-width:860px) 50vw, 25vw" width="900" height="1125" alt="" decoding="async" loading="lazy"><p aria-hidden="true">손이 찢어지는<br>3가지 이유</p></div><div class="cv c2" role="img" aria-label="파란 바닥에서 옆구리를 늘이는 게시물 예시"><img src="assets/stretch-500.webp" srcset="assets/stretch-500.webp 500w, assets/stretch-900.webp 900w" sizes="(max-width:860px) 50vw, 25vw" width="900" height="1125" alt="" decoding="async" loading="lazy"><p aria-hidden="true">와드 전<br>5분 스트레칭</p></div><div class="cv c3" role="img" aria-label="햇빛 드는 브런치 테이블 게시물 예시"><img src="assets/brunch-500.webp" srcset="assets/brunch-500.webp 500w, assets/brunch-900.webp 900w" sizes="(max-width:860px) 50vw, 25vw" width="900" height="1125" alt="" decoding="async" loading="lazy"><p aria-hidden="true">주말 한정<br>브런치</p></div><div class="cv c4" role="img" aria-label="색색의 니트를 쌓아 둔 게시물 예시"><img src="assets/knit-500.webp" srcset="assets/knit-500.webp 500w, assets/knit-900.webp 900w" sizes="(max-width:860px) 50vw, 25vw" width="900" height="1125" alt="" decoding="async" loading="lazy"><p aria-hidden="true">컬러별<br>코디 가이드</p></div><div class="cv c5" role="img" aria-label="꽃다발을 묶는 손 게시물 예시"><img src="assets/flowers-500.webp" srcset="assets/flowers-500.webp 500w, assets/flowers-900.webp 900w" sizes="(max-width:860px) 50vw, 25vw" width="900" height="1125" alt="" decoding="async" loading="lazy"><p aria-hidden="true">첫 방문<br>고객 혜택</p></div><div class="cv c6" role="img" aria-label="카멜 코트를 입고 걷는 여성 게시물 예시"><img src="assets/coat-500.webp" srcset="assets/coat-500.webp 500w, assets/coat-900.webp 900w" sizes="(max-width:860px) 50vw, 25vw" width="900" height="1125" alt="" decoding="async" loading="lazy"><p aria-hidden="true">가을<br>출근룩 5</p></div><div class="cv c7" role="img" aria-label="도자기 화병 다섯 점 게시물 예시"><img src="assets/ceramics-500.webp" srcset="assets/ceramics-500.webp 500w, assets/ceramics-900.webp 900w" sizes="(max-width:860px) 50vw, 25vw" width="900" height="1125" alt="" decoding="async" loading="lazy"><p aria-hidden="true">신상 입고<br>D-3</p></div><div class="cv c8" role="img" aria-label="딸기 라테 한 잔 게시물 예시"><img src="assets/latte-500.webp" srcset="assets/latte-500.webp 500w, assets/latte-900.webp 900w" sizes="(max-width:860px) 50vw, 25vw" width="900" height="1125" alt="" decoding="async" loading="lazy"><p aria-hidden="true">이번 주<br>신메뉴</p></div></div>
+</section>
 
-<style>
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;align-items:stretch}
-.pl{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px}
-.pl.top{border:2px solid var(--ink)}
-.pl h3{font:800 22px Inter,sans-serif}
-.pl .price{font:900 34px Inter,"Noto Sans KR",sans-serif}
-.pl .price small{font-size:15px;font-weight:500;color:var(--sub)}
-.pl ul{margin:6px 0 0;padding-left:18px;color:var(--sub);font-size:15px}
-.pl .tag{align-self:flex-start;font:800 12px Inter,sans-serif;background:var(--volt);color:#111;border-radius:6px;padding:3px 8px}
-.setup{margin-top:16px;color:var(--sub);font-size:15px}
-</style>
-<section id="plans"><div class="w">
-<h2>월 정액 요금</h2>
-<p class="lead">모든 금액은 월 기준, 부가세 별도입니다. 월 선불이며 세금계산서를 발행합니다.</p>
-<div class="plans" id="plans-list"></div>
+<section class="how" id="how">
+<header><h2>여러 AI를 하나의<br>제작 라인으로</h2><p class="lead">이미지, 영상, 내레이션, 카피를 각각 다른 AI 도구로 만들고, 사람이 기획과 검수를 맡습니다. 그래서 적은 비용으로 꾸준히 올릴 수 있습니다.</p></header>
+<ol class="line"><li><img src="assets/step1.webp" width="440" height="560" alt="" loading="lazy" decoding="async"><h3>계정 진단</h3><p>지금 피드, 경쟁 계정, 타깃 고객을 보고 무엇을 올려야 할지 정합니다.</p></li><li><img src="assets/step2.webp" width="429" height="560" alt="" loading="lazy" decoding="async"><h3>브랜드 키트와 30일 캘린더</h3><p>색, 글꼴, 말투, 캐릭터를 정하고 한 달 치 주제를 짭니다.</p></li><li><img src="assets/step3.webp" width="495" height="560" alt="" loading="lazy" decoding="async"><h3>AI 제작</h3><p>이미지·영상·보이스·카피를 AI로 만들고 사람이 다듬습니다.</p></li><li><img src="assets/step4.webp" width="396" height="560" alt="" loading="lazy" decoding="async"><h3>승인 후 예약 업로드</h3><p>모든 콘텐츠는 사장님 승인 뒤에만 올라갑니다.</p></li><li><img src="assets/step5.webp" width="480" height="560" alt="" loading="lazy" decoding="async"><h3>월간 리포트</h3><p>무엇이 반응을 얻었는지 보고 다음 달을 조정합니다.</p></li></ol>
+<p class="stack"><b>Claude · Higgsfield · ElevenLabs</b>를 비롯한 여러 AI 플랫폼을 하나의 시스템으로 묶었습니다. 작업마다 가장 강한 AI를 골라 연결하기 때문에, 따로따로 맡기던 기획·디자인·영상 편집·내레이션이 하나의 흐름 안에서 빠르고 일관되게 끝납니다.</p>
+</section>
+
+<section class="plans" id="plans">
+<header><h2>월 정액 요금</h2><p class="lead">모든 금액은 월 기준, 부가세 별도입니다. 월 선불이며 세금계산서를 발행합니다.</p></header>
+<div class="mon"><div class="bar"><h3>한 달 피드 미리보기</h3><div class="pick" role="group" aria-label="요금제 고르기"><button type="button" data-c="8" data-r="4" aria-pressed="false">Lite</button><button type="button" data-c="15" data-r="15" aria-pressed="true">Standard</button><button type="button" data-c="25" data-r="25" aria-pressed="false">Pro</button></div></div>
+<div class="days" data-assets="assets/" aria-hidden="true"></div><output data-t="카드뉴스 {c}건 + 숏폼 영상 {r}건, 배치 예시">카드뉴스 15건 + 숏폼 영상 15건, 배치 예시</output></div>
+<div class="cols"><div class="pl"><h3>Lite</h3><p class="pr">59만원 <small>/ 월</small></p><ul><li>카드뉴스 8건</li><li>숏폼 영상 4건</li><li>월간 캘린더</li></ul></div><div class="pl top3"><h3>Standard <small>추천</small></h3><p class="pr">99만원 <small>/ 월</small></p><ul><li>카드뉴스 15건</li><li>숏폼 영상 15건</li><li>주간 테마 기획</li><li>게시 일정 관리</li></ul></div><div class="pl"><h3>Pro</h3><p class="pr">149만원 <small>/ 월</small></p><ul><li>카드뉴스 25건</li><li>숏폼 영상 25건</li><li>주간 테마 기획</li><li>게시 일정 관리</li><li>월간 성과 리포트</li><li>AI 마케팅 전략 컨설팅</li></ul></div></div>
 <p class="setup">처음 한 번 <b>초기 세팅 30만원</b>: 브랜드 키트, 캐릭터·보이스 설정, 30일 콘텐츠 캘린더.</p>
-</div></section>
+</section>
 
-<style>
-.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.wk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;text-decoration:none;display:block}
-.wk h3{font-size:19px;font-weight:800;margin-bottom:6px}.wk p{margin:0 0 10px;color:var(--sub);font-size:15px}
-.wk span{font:700 14px Inter,sans-serif;border-bottom:2px solid var(--volt)}
-</style>
-<section id="work"><div class="w">
-<h2>작업 사례</h2>
-<p class="lead">FRAMO 팀이 AI로 직접 만들고 운영하는 계정입니다. 고객사 운영 사례는 DM으로 요청하시면 보여드립니다.</p>
-<div class="work">
-<a class="wk" href="https://www.instagram.com/eightsecondskr/"><h3>8초 | EIGHT SECONDS</h3><p>AI로 제작한 한국 액션 숏드라마 시리즈. 캐릭터 카드와 릴스를 함께 운영합니다.</p><span>@eightsecondskr 보기</span></a>
-<a class="wk" href="https://www.instagram.com/framo.kr/"><h3>FRAMO 공식 계정</h3><p>SNS 운영 팁과 AI 제작 과정을 카드뉴스로 올립니다.</p><span>@framo.kr 보기</span></a>
-</div>
-</div></section>
+<section class="work" id="work">
+<header><h2>작업 사례</h2><p class="lead">FRAMO 팀이 AI로 직접 만들고 운영하는 계정입니다. 고객사 운영 사례는 DM으로 요청하시면 보여드립니다.</p></header>
+<a class="es" href="https://www.instagram.com/eightsecondskr/"><img src="assets/es2-800.webp" width="800" height="1433" alt="8초의 한 장면: 검은 가면을 쓰고 찻잔을 든 백 회장" loading="lazy" decoding="async"><img src="assets/es1-800.webp" width="800" height="1433" alt="8초의 한 장면: 물이 고인 지하 주차장에서 마주 선 두 파이터" loading="lazy" decoding="async"><img src="assets/es3-800.webp" width="800" height="1433" alt="8초의 한 장면: 붕대 감은 손이 낡은 승강기 버튼을 누른다" loading="lazy" decoding="async"><div class="cap"><h3>8초 | EIGHT SECONDS</h3><div><p>AI로 제작한 한국 액션 숏드라마 시리즈. 캐릭터 카드와 릴스를 함께 운영합니다.</p><span class="go2">@eightsecondskr 보기</span></div></div></a>
+<a class="own" href="https://www.instagram.com/framo.kr/"><svg viewBox="1125 133 275 233" aria-hidden="true"><rect x="1151.06" y="159.43" width="223.05" height="181.13" rx="39.33" fill="#0d0d0d" stroke="#0d0d0d" stroke-width="51.77"/><path d="M1230.90,208.08 L1306.36,250.00 L1230.90,291.92 Z" fill="#E6FF3D" stroke="#E6FF3D" stroke-width="13.42" stroke-linejoin="round"/></svg><div><h3>FRAMO 공식 계정</h3><p>SNS 운영 팁과 AI 제작 과정을 카드뉴스로 올립니다.</p><span class="go2">@framo.kr 보기</span></div></a>
+</section>
 
-<style>
-.faq details{border-bottom:1px solid var(--line);padding:16px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px;min-height:28px}
-.faq p{margin:10px 0 0;color:var(--sub)}
-</style>
-<section id="faq"><div class="w faq">
-<h2>자주 묻는 질문</h2>
-<div id="faqs"></div>
-</div></section>
+<section class="faq" id="faq"><h2>자주 묻는 질문</h2><div><details><summary>촬영을 따로 해야 하나요?</summary><p>아니요. AI로 이미지와 영상을 만들기 때문에 촬영 없이 시작할 수 있습니다. 매장이나 제품 사진·영상이 있으면 함께 활용합니다.</p></details><details><summary>올리기 전에 확인할 수 있나요?</summary><p>네. 모든 콘텐츠는 승인하신 것만 올라갑니다. 수정 요청도 반영합니다.</p></details><details><summary>어떤 업종이 맞나요?</summary><p>피트니스·스포츠부터 시작했고, 외식·카페, 패션, 라이프스타일 브랜드도 맡을 수 있습니다.</p></details><details><summary>계정 비밀번호를 넘겨야 하나요?</summary><p>아니요. Meta 비즈니스 도구에서 FRAMO를 파트너로 추가하는 방식으로 연결해 예약 업로드를 합니다.</p></details><details><summary>결제와 증빙은 어떻게 하나요?</summary><p>월 선불이며 세금계산서를 발행합니다.</p></details></div></section>
 
-<style>
-#contact{background:#111;color:#F4F2EC;border:0}
-#contact h2{color:#F4F2EC}
-#contact .lead{color:#b9b7b0}
-.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.ct div{border:1px solid #333;border-radius:18px;padding:24px}
-.ct b{display:block;font:800 22px Inter,sans-serif;margin:4px 0 14px;overflow-wrap:anywhere}
-.ct small{color:#9a988f}
-.ct .btn.ghost{color:#F4F2EC;border-color:#F4F2EC}
-footer{background:#111;color:#8f8d86;font-size:13px;padding:24px 0 40px;border-top:1px solid #2a2a2a}
-footer .logo{color:#F4F2EC;height:20px;margin-bottom:10px}
-</style>
-<section id="contact"><div class="w">
-<h2>무료 샘플부터 받아보세요</h2>
-<p class="lead">계정 주소와 업종을 보내주시면, 그 계정에 맞춘 카드뉴스 샘플 1세트를 만들어 드립니다. 마음에 들 때만 계약하시면 됩니다.</p>
-<div class="ct">
-<div><small>인스타그램 DM</small><b>@framo.kr</b><a class="btn" href="https://ig.me/m/framo.kr">DM 보내기</a></div>
-<div><small>이메일</small><b>framoaikr@gmail.com</b><button class="btn ghost" id="copy" type="button">주소 복사</button></div>
-</div>
-</div></section>
-<footer><div class="w"><svg class="logo" viewBox="195 118 1210 265" role="img" aria-label="FRAMO"><path d="M215.0056271101663 366.4499187195198H271.27672877328996V277.1976991371764H376.1598099287233V230.93034888083028H271.27672877328996V181.38051769413528H383.19369763661376V133.55008128048016H215.0056271101663Z M401.563086157309 366.4499187195198H457.8341878204327V289.07715393272474H494.09778667000126L532.0807802926097 366.4499187195198H591.4780542703514L546.7737901713142 277.66662498436915C571.1579342253345 265.0056271101663 585.3820182568463 242.18456921345503 585.3820182568463 212.3296236088533C585.3820182568463 164.03026134800547 551.4630486432412 133.55008128048016 497.536576216081 133.55008128048016H401.563086157309ZM457.8341878204327 244.8418156808803V179.6611229210954H493.6288608228086C516.293610103789 179.6611229210954 530.3613855195699 192.4784294110291 530.3613855195699 212.3296236088533C530.3613855195699 232.0245091909466 516.293610103789 244.8418156808803 493.78516943853947 244.8418156808803Z M594.6855070651495 366.4499187195198H655.802175815931L670.0262598474428 321.58934600475175H752.7135175690885L766.4686757534076 366.4499187195198H829.304739277229L748.805802175816 133.55008128048016H674.7155183193698ZM684.0940352632238 277.66662498436915 688.314367887958 264.0677754157809C696.4424159059648 238.12054520445164 703.945229461048 212.6422408403151 711.9169688633239 184.03776416156057C719.7323996498687 212.6422408403151 727.235213204952 238.12054520445164 734.894335375766 264.0677754157809L739.1146680005003 277.66662498436915Z M841.890709015881 366.4499187195198H897.0676503688884V265.6308615730899C897.0676503688884 250.3126172314618 895.9734900587721 222.33337501563085 895.3482555958485 195.6046017256471C903.0073777666626 222.80230086282353 910.8228085532076 250.62523446292357 915.6683756408654 265.6308615730899L949.7436538702015 366.4499187195198H995.2294610478931L1028.6795048143056 265.6308615730899C1033.6813805176944 250.0 1041.65311991997 220.77028885832186 1049.468550706515 192.4784294110291C1048.8433162435915 220.14505439539826 1047.5928473177444 249.68738276853819 1047.5928473177444 265.6308615730899V366.4499187195198H1102.7697886707517V133.55008128048016H1019.4572964861825L989.7586594973116 224.99062148305612C985.3820182568464 239.83993997749155 978.348130548956 265.474552957359 972.5647117669128 287.51406777541575C966.7812929848694 265.474552957359 959.5910966612481 239.83993997749155 955.058146805052 224.99062148305612L925.0468925847193 133.55008128048016H841.890709015881Z" fill="currentColor"/><rect x="1151.06" y="159.43" width="223.05" height="181.13" rx="39.33" fill="none" stroke="currentColor" stroke-width="51.77"/><path d="M1230.90,208.08 L1306.36,250.00 L1230.90,291.92 Z" fill="#E6FF3D" stroke="#E6FF3D" stroke-width="13.42" stroke-linejoin="round"/></svg>프레이모 (FRAMO) · 대표 황성우 · framoaikr@gmail.com</div></footer>
-
-<script>
-{
-const feed=[["a","풀업할 때 손이 찢어지는 3가지 이유"],["b","이번 주 신메뉴 3"],["c","첫 방문 고객 혜택"],["d","가을 출근룩 5"],["a","와드 전 5분 스트레칭"],["c","사장님 추천 페어링"],["b","후기 모음 ZIP"],["d","신상 입고 D-3"],["a","하이록스 첫 출전 체크리스트"],["c","주말 한정 브런치"],["b","스쿼트 무릎 통증 체크"],["d","컬러별 코디 가이드"],["b","오픈 3주년 이벤트"],["a","단백질 간식 TOP 4"],["c","매장 가는 길"]];
-document.getElementById('feed').innerHTML=feed.map(([k,t])=>`<div class="t ${k}">${t}</div>`).join('');
-const svc=[["월 8~25건","카드뉴스","업종에 맞는 꿀팁, 신메뉴, 신상, 이벤트를 저장·공유되는 캐러셀로 만듭니다."],["월 4~25건","숏폼 영상","AI 영상과 내레이션으로 릴스를 만들고, 보유 영상이 있으면 편집해 씁니다."],["매월","기획과 캘린더","주간 테마와 30일 캘린더를 먼저 보여드리고 승인받습니다."],["매월","업로드와 리포트","최적 시간에 예약 업로드하고, 반응 좋은 콘텐츠와 다음 달 계획을 정리해 드립니다."]];
-document.getElementById('svc').innerHTML=svc.map(([e,h,p])=>`<div><em>${e}</em><h3>${h}</h3><p>${p}</p></div>`).join('');
-const steps=[["계정 진단","지금 피드, 경쟁 계정, 타깃 고객을 보고 무엇을 올려야 할지 정합니다."],["브랜드 키트와 30일 캘린더","색, 글꼴, 말투, 캐릭터를 정하고 한 달 치 주제를 짭니다."],["AI 제작","이미지·영상·보이스·카피를 AI로 만들고 사람이 다듬습니다."],["승인 후 예약 업로드","모든 콘텐츠는 사장님 승인 뒤에만 올라갑니다."],["월간 리포트","무엇이 반응을 얻었는지 보고 다음 달을 조정합니다."]];
-document.getElementById('steps').innerHTML=steps.map(([h,p])=>`<div class="st"><div><h3>${h}</h3><p>${p}</p></div></div>`).join('');
-const plans=[["Lite","59만원","",["카드뉴스 8건","숏폼 영상 4건","월간 캘린더"]],["Standard","99만원","추천",["카드뉴스 15건","숏폼 영상 15건","주간 테마 기획","게시 일정 관리"]],["Pro","149만원","",["카드뉴스 25건","숏폼 영상 25건","주간 테마 기획","게시 일정 관리","월간 성과 리포트","AI 마케팅 전략 컨설팅"]]];
-document.getElementById('plans-list').innerHTML=plans.map(([n,p,t,l])=>`<div class="pl${t?' top':''}">${t?`<span class="tag">${t}</span>`:''}<h3>${n}</h3><div class="price">${p}<small> / 월</small></div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
-const faqs=[["촬영을 따로 해야 하나요?","아니요. AI로 이미지와 영상을 만들기 때문에 촬영 없이 시작할 수 있습니다. 매장이나 제품 사진·영상이 있으면 함께 활용합니다."],["올리기 전에 확인할 수 있나요?","네. 모든 콘텐츠는 승인하신 것만 올라갑니다. 수정 요청도 반영합니다."],["어떤 업종이 맞나요?","피트니스·스포츠부터 시작했고, 외식·카페, 패션, 라이프스타일 브랜드도 맡을 수 있습니다."],["계정 비밀번호를 넘겨야 하나요?","아니요. Meta 비즈니스 도구에서 FRAMO를 파트너로 추가하는 방식으로 연결해 예약 업로드를 합니다."],["결제와 증빙은 어떻게 하나요?","월 선불이며 세금계산서를 발행합니다."]];
-document.getElementById('faqs').innerHTML=faqs.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
-const c=document.getElementById('copy');
-c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('framoaikr@gmail.com');c.textContent='복사됨'}catch(e){c.textContent='framoaikr@gmail.com'}});
-}
-</script>
+<section class="ct" id="contact"><div class="in"><h2>무료 샘플부터<br>받아보세요</h2><p class="lead">계정 주소와 업종을 보내주시면, 그 계정에 맞춘 카드뉴스 샘플 1세트를 만들어 드립니다. 마음에 들 때만 계약하시면 됩니다.</p>
+<div class="way"><span>인스타그램 DM</span><b>@framo.kr</b><a class="btn" href="https://ig.me/m/framo.kr">DM 보내기</a></div>
+<div class="way"><span>이메일</span><b id="mail">framoaikr@gmail.com</b><button class="btn" id="copy" type="button" data-done="복사됨" aria-live="polite">주소 복사</button></div></div>
+<img src="assets/relax-900.webp" srcset="assets/relax-900.webp 900w, assets/relax-1600.webp 1600w" sizes="(max-width:860px) 100vw, 53vw" width="1600" height="1063" alt="의자에 기대 커피를 마시는 가게 주인 옆에서, 커다란 휴대폰이 게시물을 쏟아내는 판화 그림" decoding="async" loading="lazy">
+</section>
+</main>
+<footer><svg class="logo" viewBox="195 118 1210 265" role="img" aria-label="FRAMO"><path d="M215.0056271101663 366.4499187195198H271.27672877328996V277.1976991371764H376.1598099287233V230.93034888083028H271.27672877328996V181.38051769413528H383.19369763661376V133.55008128048016H215.0056271101663Z M401.563086157309 366.4499187195198H457.8341878204327V289.07715393272474H494.09778667000126L532.0807802926097 366.4499187195198H591.4780542703514L546.7737901713142 277.66662498436915C571.1579342253345 265.0056271101663 585.3820182568463 242.18456921345503 585.3820182568463 212.3296236088533C585.3820182568463 164.03026134800547 551.4630486432412 133.55008128048016 497.536576216081 133.55008128048016H401.563086157309ZM457.8341878204327 244.8418156808803V179.6611229210954H493.6288608228086C516.293610103789 179.6611229210954 530.3613855195699 192.4784294110291 530.3613855195699 212.3296236088533C530.3613855195699 232.0245091909466 516.293610103789 244.8418156808803 493.78516943853947 244.8418156808803Z M594.6855070651495 366.4499187195198H655.802175815931L670.0262598474428 321.58934600475175H752.7135175690885L766.4686757534076 366.4499187195198H829.304739277229L748.805802175816 133.55008128048016H674.7155183193698ZM684.0940352632238 277.66662498436915 688.314367887958 264.0677754157809C696.4424159059648 238.12054520445164 703.945229461048 212.6422408403151 711.9169688633239 184.03776416156057C719.7323996498687 212.6422408403151 727.235213204952 238.12054520445164 734.894335375766 264.0677754157809L739.1146680005003 277.66662498436915Z M841.890709015881 366.4499187195198H897.0676503688884V265.6308615730899C897.0676503688884 250.3126172314618 895.9734900587721 222.33337501563085 895.3482555958485 195.6046017256471C903.0073777666626 222.80230086282353 910.8228085532076 250.62523446292357 915.6683756408654 265.6308615730899L949.7436538702015 366.4499187195198H995.2294610478931L1028.6795048143056 265.6308615730899C1033.6813805176944 250.0 1041.65311991997 220.77028885832186 1049.468550706515 192.4784294110291C1048.8433162435915 220.14505439539826 1047.5928473177444 249.68738276853819 1047.5928473177444 265.6308615730899V366.4499187195198H1102.7697886707517V133.55008128048016H1019.4572964861825L989.7586594973116 224.99062148305612C985.3820182568464 239.83993997749155 978.348130548956 265.474552957359 972.5647117669128 287.51406777541575C966.7812929848694 265.474552957359 959.5910966612481 239.83993997749155 955.058146805052 224.99062148305612L925.0468925847193 133.55008128048016H841.890709015881Z" fill="currentColor"/><rect class="box" x="1151.06" y="159.43" width="223.05" height="181.13" rx="39.33" fill="none" stroke="currentColor" stroke-width="51.77"/><path d="M1230.90,208.08 L1306.36,250.00 L1230.90,291.92 Z" fill="#E6FF3D" stroke="#E6FF3D" stroke-width="13.42" stroke-linejoin="round"/></svg><span>프레이모 (FRAMO) · 대표 황성우 · framoaikr@gmail.com</span></footer>
+<script src="assets/site.js"></script>
 </body>
 </html>

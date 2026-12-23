@@ -1,0 +1,10 @@
+framo.kr image and font credits (23 December 2026)
+
+Images made for FRAMO with AI (ElevenLabs image tool, paid Creator plan). They show no real person, shop or client:
+street, owner, kettlebell, stretch, brunch, latte, coat, knit, flowers, ceramics, step1 to step5, relax; og.png and og-en.png are built from street.
+ElevenLabs states that paid plans include a commercial licence (elevenlabs.io, "Can I publish the content I generate on the platform?", read 23 December 2026).
+
+The black and white versions (names ending in -raw and -reel) are made from the same images.
+es1, es2, es3: stills from FRAMO's own AI-made series EIGHT SECONDS (@eightsecondskr).
+
+Font: Wanted Sans, (c) 2024 Wanted Lab, Inc., SIL Open Font License 1.1, reduced to the characters used here. Licence text: wanted-sans-OFL.txt.
